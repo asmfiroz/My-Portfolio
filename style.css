@@ -171,6 +171,65 @@ body{
     margin: 5px 0 10px 0;
 }
 
+.footer{
+    background-color: #2454c3;
+    color: white;
+    border-radius: 25px;
+    padding: 25px 40px;
+}
+.footer .footer-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-contact{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-contact p{
+    margin: 2px 0 0 0 ;
+    font-size: 13px;
+}
+
+.footer-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 25px;
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.footer-social{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+    padding-left: 25px;
+}
+.footer-social .btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+.footer-social .github { background-color: #181717; }
+.footer-social .linkedin { background-color: #0a66c2; }
+.footer-social .facebook { background-color: #1877f2; }
+.footer-social .youtube { background-color: #ff0000; }
+
+
+
+
 
 
 
@@ -190,6 +249,17 @@ body{
     }
     .about-projects{
         grid-column: span 2;
+    }
+
+    .footer .footer-cards{
+        flex-wrap: wrap;
+        justify-content: space-between;
+        text-align: center;
+    }
+
+    .footer-item, .footer-social{
+        border-left: none;
+        padding-left: 0;
     }
     
 }
@@ -232,5 +302,16 @@ body{
         flex-direction: column-reverse;
         text-align: center;
         gap: 15px;
+    }
+
+    .footer{
+        padding: 25px 20px;
+    }
+    .footer .footer-cards{
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-contact{
+        flex-direction: column;
     }
 }
